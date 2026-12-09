@@ -30,7 +30,7 @@ export default function Home() {
               Available for freelance projects
             </span>
             <p className="mt-8 text-sm font-bold tracking-[.2em] text-blue-300">
-              HELLO, I'M AJAY KUMAR PRASAD
+              HELLO, I&apos;M AJAY KUMAR PRASAD
             </p>
             <h1 className="mt-5 max-w-3xl text-5xl font-black leading-[1.08] tracking-tight sm:text-6xl xl:text-7xl">
               I build digital experiences that move businesses forward
