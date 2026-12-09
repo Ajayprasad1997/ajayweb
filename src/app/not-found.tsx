@@ -1,0 +1,2 @@
+import Link from "next/link";
+export default function NotFound(){return <div className="container-shell flex min-h-[60vh] flex-col items-center justify-center text-center"><p className="text-sm font-bold tracking-widest text-blue-600">404 — PAGE NOT FOUND</p><h1 className="mt-4 text-5xl font-black">This page doesn't exist.</h1><p className="mt-4 text-slate-500">The page may have moved or the link may be incorrect.</p><Link href="/" className="btn-primary mt-8">Back to home</Link></div>}
