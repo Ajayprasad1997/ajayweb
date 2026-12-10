@@ -33,7 +33,11 @@ body { background: #f8fafc; color: var(--ink); transition: background-color .25s
 .dark .bg-slate-50 { background-color:#0b1220 !important; }
 .dark .text-slate-900,.dark .text-slate-800,.dark .text-slate-700 { color:#e5e7eb !important; }
 .dark .text-slate-600,.dark .text-slate-500 { color:#a8b3c5 !important; }
-.dark .border-slate-100,.dark .border-slate-200,.dark .border-slate-200\\/70 { border-color:#26354c !important; }
+.dark .border-slate-100,
+.dark .border-slate-200,
+.dark .border-slate-200\/70 {
+  border-color: #26354c !important;
+}
 .dark .soft-card { background:#111c2e; border-color:#26354c; box-shadow:0 12px 40px rgba(0,0,0,.16); }
 .dark .btn-secondary { background:#111c2e; color:#e2e8f0; border-color:#334155; }
 .dark input,.dark textarea,.dark select { background:#0b1220 !important; color:#e5e7eb !important; border-color:#334155 !important; }

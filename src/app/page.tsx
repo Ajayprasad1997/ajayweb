@@ -3,10 +3,6 @@ import {
   ArrowRight,
   ArrowUpRight,
   Code2,
-  Download,
-  Sparkles,
-  CheckCircle2,
-  StarHalf,
   StarIcon,
 } from "lucide-react";
 import Reveal from "@/components/Reveal";
@@ -16,6 +12,7 @@ import { services } from "@/data/services";
 import { projects } from "@/data/projects";
 import { site } from "@/data/site";
 import Typewriter from "@/components/Typewriter";
+import Image from "next/image";
 export default function Home() {
   return (
     <>
@@ -50,7 +47,7 @@ export default function Home() {
                 href="/contact"
                 className="inline-flex items-center gap-2 rounded-full border border-white/20 px-6 py-3 text-sm font-bold text-white hover:bg-white/10"
               >
-                Let's Work Together <ArrowRight size={17} />
+                Let&apos;s Work Together <ArrowRight size={17} />
               </Link>
             </div>
             <div className="mt-12 flex flex-wrap gap-x-8 gap-y-4 border-t border-white/10 pt-7">
@@ -85,11 +82,12 @@ export default function Home() {
               <div className="mt-6 flex aspect-[4/4.1] items-center justify-center overflow-hidden rounded-[24px] bg-gradient-to-br from-slate-700 via-slate-800 to-blue-950">
                 <div className="text-center">
                   <div className="mx-auto flex h-36 w-36 items-center justify-center border border-white/20 bg-white/10 text-5xl font-black text-white shadow-xl">
-                     <img
-                        src="/images/ajay_pic.png"
-                        alt="Website Banner"
-                        width="142"
-                        height="112"
+                    <Image
+                      src="/images/ajay_pic.png"
+                      alt="Ajay Kumar Prasad"
+                      width={141}
+                      height={112}
+                      priority
                     />
                   </div>
                   <p className="mt-6 text-2xl font-black">Ajay Kumar</p>
@@ -159,7 +157,7 @@ export default function Home() {
           <div className="flex flex-col justify-between gap-5 md:flex-row md:items-end">
             <SectionHeading
               eyebrow="Selected Work"
-              title="A few projects I've worked on"
+              title="A few projects I have worked on"
               description="A selection of website and application work. Open each project to see its overview and technology stack."
             />
             <Link href="/projects" className="btn-secondary mb-11">
@@ -179,13 +177,13 @@ export default function Home() {
             <div className="grid items-center gap-8 md:grid-cols-[1fr_auto]">
               <div>
                 <span className="text-xs font-bold tracking-[.2em] text-blue-200">
-                  LET'S BUILD SOMETHING GREAT
+                  LETS BUILD SOMETHING GREAT
                 </span>
                 <h2 className="mt-4 max-w-2xl text-3xl font-black sm:text-4xl">
-                  Have a project in mind? Let's make it happen.
+                  Have a project in mind? Lets make it happen.
                 </h2>
                 <p className="mt-4 max-w-xl leading-7 text-blue-100">
-                  Tell me what you're planning. I would be happy to discuss your
+                  Tell me what you are planning. I would be happy to discuss your
                   website or development requirements.
                 </p>
               </div>

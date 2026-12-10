@@ -19,7 +19,7 @@ export default function FloatingActions() {
       {showTop && <button className="back-to-top" onClick={() => window.scrollTo({ top: 0, behavior: "smooth" })} aria-label="Back to top" title="Back to top"><ArrowUp size={21}/></button>}
     </div>
     <div className="mobile-bottom-cta">
-      <Link href="/contact" className="mobile-talk">Let's Talk <span>↗</span></Link>
+      <Link href="/contact" className="mobile-talk">Lets Talk <span>↗</span></Link>
       <a href={`https://wa.me/${site.whatsapp}`} target="_blank" rel="noreferrer" className="mobile-whatsapp"><MessageCircle size={19}/> WhatsApp</a>
     </div>
   </>;

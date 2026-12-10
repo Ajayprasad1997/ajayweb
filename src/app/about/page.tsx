@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import { ArrowUpRight, CheckCircle2, Download } from "lucide-react";
 import SectionHeading from "@/components/SectionHeading";
+import Image from "next/image";
 export const metadata: Metadata = { title: "About Me" };
 const facts = [
   ["Full Name", "Ajay Kumar Prasad"],
@@ -33,11 +34,12 @@ export default function AboutPage() {
           <div className="flex min-h-[380px] items-center justify-center rounded-[30px] bg-gradient-to-br from-blue-100 via-indigo-100 to-violet-100">
             <div className="text-center">
               <div className="mx-auto flex h-36 w-36 items-center justify-center border border-white/20 bg-white/10 text-5xl font-black text-white shadow-xl">
-                     <img
+                     <Image
                         src="/images/ajay_pic.png"
-                        alt="Website Banner"
-                        width="142"
-                        height="112"
+                        alt="Ajay Kumar Prasad"
+                        width={141}
+                        height={112}
+                        priority
                     />
                   </div>
               <p className="mt-5 font-bold text-slate-700">
